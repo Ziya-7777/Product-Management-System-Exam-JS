@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <title>❤️Product-Management-System</title>
+        <!-- Required meta tags -->
+        <meta charset="utf-8" />
+        <meta
+            name="viewport"
+            content="width=device-width, initial-scale=1, shrink-to-fit=no"
+        />
+
+        <!-- Bootstrap CSS v5.2.1 -->
+        <link
+            href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+            rel="stylesheet"
+            integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN"
+            crossorigin="anonymous"
+        />
+        <link rel="stylesheet" href="./css/style.css" type="text/css">
+    </head>
+
+    <!-- header section starts -->
+    <body>
+        <nav class="navbar navbar-expand-lg bg-body-tertiary">
+    <div class="container-fluid">
+        <a class="navbar-brand fw-bolder text-danger" href="javascript:void(0)">Product Management System</a>
+        <button class="navbar-toggler" 
+        type="button" 
+        data-bs-toggle="collapse"    
+        data-bs-target="#navbarSupportedContent" 
+        aria-controls="navbarSupportedContent"     
+        aria-expanded="false" 
+        aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+        </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active fw-bold text-secondary" aria-current="page" href="javascript:void(0)">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link fw-bold text-secondary" href="./view-products.html">View Products</a>
+        </li>
+      </ul>
+     
+      <form class="d-flex" role="search">
+        <input class="form-control me-2" id="search" type="search" placeholder="Search" aria-label="Search"/>
+        <button class="btn btn-outline-success" type="submit">Search</button>
+      </form>
+    </div>
+  </div>
+</nav>
+    <!-- header section ends -->
+
+    <!-- form section starts -->
+
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-md-6">
+
+                <form method="post" id="productForm">
+                    <h3 class="m-3 text-center text-success fw-bolder">Add Products Page</h3>
+
+                    <div class="col-md-12">
+                         <label for="title" class="form-label fw-bolder">Title</label>
+                        <input type="text" id="title" name="name" class="form-control mb-3 product-input text-capitalize">
+                    <label for="image" class="form-label fw-bolder">Image</label>
+                        <input type="url" id="image" name="image" class="form-control mb-3 product-input text-capitalize">
+                    <label for="price" class="form-label fw-bolder">Price</label>
+                        <input type="number" id="price" name="price" class="form-control mb-3 product-input text-capitalize">
+                    <label for="category" class="form-label" >Category</label>
+                    <select name="category" id="category" class="form-control mb-3 product-input text-capitalize text-danger">
+                        <option  selected disabled> --- Selected Category ---</option>
+                        <option value="low">Low</option>
+                        <option value="medium">Medium</option>
+                        <option value="high">High</option>
+                        
+                    </select>
+                    <label for="stocks" class="form-label" >Stocks</label>
+                        <input type="number" id="stocks" name="stocks" class="form-control mb-3 product-input text-capitalize">
+                    <label for="Description" class="form-label" >Description</label>
+                        <input type="Description" id="Description" name="Description" class="form-control mb-3 product-input text-capitalize">
+
+                    <button type="submit" class="btn btn-outline-primary my-3">Submit</button>
+                    <a href="./view-products.html" class="btn btn-outline-success">View Products</a>
+                    </div>
+
+                   
+                </form>
+            </div>
+        </div>
+       </div>
+    <!-- form section ends -->
+        <!-- Bootstrap JavaScript Libraries -->
+        <script
+            src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+            integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+            crossorigin="anonymous"
+        ></script>
+
+        <script
+            src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.min.js"
+            integrity="sha384-BBtl+eGJRgqQAUMxJ7pMwbEyER4l1g+O15P+16Ep7Q9Q+zqX6gSbd85u4mG4QzX+"
+            crossorigin="anonymous"
+        ></script>
+        <script src="./js/script.js"></script>
+    </body>
+</html>
